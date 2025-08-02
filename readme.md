@@ -7,3 +7,10 @@
 2: Portable artifact, easily shared and moved around
 3: Makes development and deployment more efficient
 ```
+## Where do containers live?
+
+```
+Container repository
+Private Repositories
+Public repository for docker
+```
